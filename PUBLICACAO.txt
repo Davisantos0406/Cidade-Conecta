@@ -1,0 +1,9 @@
+Cidade Conecta 2.4 — PostgreSQL
+1. Crie um projeto gratuito no Neon (neon.com) e copie a connection string PostgreSQL com sslmode=require.
+2. No PowerShell, dentro de backend, execute npm.cmd install.
+3. Configure $env:DATABASE_URL=Read-Host 'Connection string Neon'
+   $env:ADMIN_EMAIL='gestor@cidadeconecta.com'
+   $env:ADMIN_PASSWORD=Read-Host 'Nova senha exclusiva'
+4. npm.cmd start e abra http://localhost:5000.
+5. Após testar, publique o código no GitHub (sem credenciais). No Render use o render.yaml ou os comandos nele indicados. Configure as variáveis no painel do Render, não no GitHub.
+Banco novo: contas SQLite antigas não são migradas. A conta admin é criada apenas se o email ainda não existir. O frontend original ainda usa dados demonstrativos para funcionalidades além da autenticação; integração completa de avaliações e painel com API é uma etapa posterior.
