@@ -348,6 +348,496 @@ body.high-contrast #review-form button[type=submit] { background: #ffcf40 !impor
 body.high-contrast #review-form button[type=submit]:hover { background: #ffdf70 !important; }
 body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
 </style>
+
+<style id="cc-mobile-25">
+@media (max-width:1023px) {
+ html { -webkit-text-size-adjust:100%; overflow-x:hidden; }
+ body { height:100vh; height:100dvh; max-width:100vw; overflow-x:hidden; }
+ body > main { width:100%; min-width:0; overflow-x:hidden; }
+ :is(button,a[href],a[onclick],summary,[role="button"]) {min-height:44px;}
+ :is(button,a[href],a[onclick],summary,[role="button"]):focus-visible {outline:3px solid #2563eb;outline-offset:2px;}
+ body.high-contrast :is(button,a[href],a[onclick],summary,[role="button"]):focus-visible {outline-color:#ffcf40;}
+ body:not(.welcome-mode) #mobile-header { display:flex !important; }
+ #mobile-header { flex-shrink:0; padding:10px max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left)); gap:12px; }
+ #mobile-header .cc-brand-icon { width:42px;height:42px; }
+ #mobile-menu-button { min-width:44px;min-height:44px; border:1px solid #94a3b8; }
+ body.high-contrast #mobile-menu-button {color:#ffcf40!important;}
+ #app-sidebar {position:fixed; width:min(320px,88vw); overflow-y:auto; height:100vh;height:100dvh; z-index:1500;padding-bottom:env(safe-area-inset-bottom);}
+ #app-sidebar.-translate-x-full {transform:translateX(-100%)!important; visibility:hidden;}
+ #app-sidebar.translate-x-0 {transform:translateX(0)!important;visibility:visible;}
+ #sidebar-overlay:not(.hidden) {display:block!important;z-index:1499;}
+ #app-sidebar nav button {min-height:48px;font-size:.95rem;}
+ #accessibility-bar {flex-shrink:0;gap:8px;flex-wrap:wrap;padding:8px max(12px,env(safe-area-inset-right)) 8px max(12px,env(safe-area-inset-left));}
+ #accessibility-bar > div:last-child {gap:6px;flex-wrap:wrap;margin-left:auto;}
+ #accessibility-bar button {min-height:44px;min-width:44px;font-size:.875rem!important;}
+ #accessibility-bar #btn-contrast {white-space:normal;text-align:center;}
+ main > section:not(#screen-busca) {width:100%;min-width:0;flex-shrink:0;overflow-wrap:anywhere;}
+ main > section:not(#screen-busca) :is(.flex,.grid) > * {min-width:0;}
+ main > section:not(#screen-busca) :is(input:not([type=checkbox]),select,textarea) {max-width:100%;min-height:48px;font-size:1rem;}
+ main input[type=checkbox] {width:22px!important;height:22px!important;min-width:22px;flex-shrink:0;}
+ main > section:not(#screen-busca) .flex.items-center.justify-between {flex-wrap:wrap;gap:8px;}
+ #screen-home {gap:24px;}
+ #screen-home > div {min-width:0;}
+ #screen-home .grid > div[onclick] {min-height:132px;padding:14px;display:flex;flex-direction:column;justify-content:center;}
+ #screen-home .grid > div[onclick] h4 {font-size:.875rem;line-height:1.3;}
+ #screen-home .grid > div[onclick] span {font-size:.75rem;line-height:1.35;}
+ #screen-home img {max-width:100%;}
+ #screen-home .relative.bg-gradient-to-br {padding:24px;}
+ #screen-home .relative.bg-gradient-to-br h2 {font-size:clamp(1.75rem,5vw,3rem);}
+ #screen-home .relative.bg-gradient-to-br .grid {gap:12px;}
+ #screen-detalhes {gap:20px;}
+ #screen-detalhes > div {min-width:0;}
+ #screen-detalhes #detail-title {font-size:clamp(1.6rem,4.5vw,2rem);line-height:1.2;overflow-wrap:anywhere;}
+ #screen-detalhes :is(#detail-address,#detail-phone,#detail-hours) {align-items:flex-start;font-size:.875rem;line-height:1.5;}
+ #screen-detalhes > div:first-child > div > div:last-child {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;}
+ #screen-detalhes > div:first-child > div > div:last-child button {width:100%;min-width:0;white-space:normal;line-height:1.35;}
+ #screen-detalhes [id^="badge-"] {font-size:.75rem;white-space:normal;text-align:right;}
+ #screen-detalhes #comments-container {max-height:none;padding-right:0;}
+ #screen-avaliar .star-btn {width:48px;height:48px;min-width:44px;padding:6px;display:inline-flex;align-items:center;justify-content:center;}
+ #screen-avaliar .star-btn svg {width:32px;height:32px;}
+ #screen-avaliar #review-form label:has(input[type=checkbox]) {min-height:48px;font-size:.875rem;}
+ #screen-avaliar #review-lock-card {align-items:flex-start;}
+ #screen-admin > div:first-child {flex-direction:column;align-items:stretch;}
+ #screen-admin > div:first-child > div {width:100%;min-width:0;}
+ #screen-admin > div:first-child .flex.items-center.gap-2 {flex-wrap:wrap;}
+ #screen-admin .max-h-52 {max-height:none;}
+ #screen-admin .truncate,#screen-admin .truncate > p {white-space:normal;overflow-wrap:anywhere;width:auto;}
+ #screen-admin [id^="btn-tab-"] {min-width:0!important;min-height:48px;flex:1 1 140px;white-space:normal;}
+ #screen-admin button {min-height:44px;white-space:normal;}
+ #screen-admin #content-tab-relatorios .flex.justify-between {align-items:flex-start;gap:8px;}
+ #screen-admin #content-tab-relatorios .flex.justify-between > :last-child {text-align:right;}
+ #screen-admin table {min-width:780px;}
+ #screen-admin .overflow-x-auto {max-width:100%;overflow-x:auto;}
+ #screen-busca:not(.hidden) {display:flex;flex:1 0 auto;flex-direction:column;height:auto;min-height:0;overflow:visible;}
+ #search-sidebar-panel:not(.hidden) {display:contents;}
+ #search-sidebar-panel > div:first-child {order:1;width:100%;padding:16px;background:#fff;border-bottom:1px solid #e5e7eb;}
+ #results-list {order:3;width:100%;background:#fff;}
+ #search-sidebar-panel .overflow-x-auto {flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;padding-bottom:6px;}
+ #search-sidebar-panel .overflow-x-auto > button {scroll-snap-align:start;flex:0 0 auto;}
+ #search-sidebar-panel button {min-height:44px;font-size:.875rem!important;white-space:normal;}
+ #search-sidebar-panel label {min-height:44px;font-size:.95rem;}
+ #search-sidebar-panel input[type=checkbox] {width:22px;height:22px;flex-shrink:0;}
+ #search-input {font-size:1rem;min-height:48px;}
+ #results-list > div {align-items:flex-start;gap:12px;}
+ #results-list > div > div:nth-child(2) {flex:1;min-width:0;}
+ #results-list h4,#results-list p {width:auto!important;white-space:normal;overflow-wrap:anywhere;}
+ #results-list h4 {font-size:1rem;line-height:1.4;}
+ #results-list p {font-size:.875rem;line-height:1.5;}
+ #results-list span {font-size:.8rem;}
+ #screen-busca > div:last-child {order:2;flex:none;width:100%;height:clamp(340px,56dvh,600px);min-height:340px;isolation:isolate;}
+ #screen-busca > #search-sidebar-panel.hidden + div {order:1;height:calc(100dvh - 140px);min-height:420px;}
+ #leaflet-map {min-height:0;height:auto;}
+ #leaflet-map ~ button {bottom:16px;right:72px;min-width:48px;min-height:48px;}
+ #floating-restore-btn {top:56px;left:12px;max-width:58%;min-height:44px;padding:8px 12px;}
+ #map-live-status {font-size:.75rem;padding:8px 12px;white-space:normal;}
+ #screen-busca .leaflet-bottom.leaflet-right {right:8px;bottom:66px;}
+ #screen-busca .leaflet-control-zoom a {width:44px;height:44px;line-height:44px;font-size:1.25rem;}
+ [vw-access-button] {right:8px!important;bottom:max(12px,env(safe-area-inset-bottom))!important;}
+ [vw-plugin-wrapper] {max-width:calc(100vw - 16px)!important;max-height:calc(100dvh - 16px)!important;}
+ #modal-cadastrar-local {overflow-y:auto;align-items:flex-start;padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));}
+ #modal-cadastrar-local > div {max-height:calc(100dvh - 24px);overflow-y:auto;padding:20px;}
+ #modal-cadastrar-local button {min-height:44px;}
+ #toast {left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));max-width:none;}
+ .cc-hero,.cc-auth {grid-template-columns:minmax(0,1fr);}
+ .cc-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+ .cc-wrap {margin:0 auto;max-width:100%;}
+ .cc-hero > *, .cc-auth > *, .cc-grid > * {min-width:0;}
+ .cc-auth > form {order:1;}
+ .cc-auth > .cc-panel {order:2;}
+ .cc-auth .cc-form {padding:clamp(20px,4vw,28px);}
+ .cc-auth .cc-form label:has(input[type=checkbox]) {display:flex;align-items:center;gap:10px;min-height:44px;}
+ .cc-auth .cc-panel > img:last-child {width:100%;max-height:280px;object-fit:cover;}
+ .cc-nav,.cc-actions {min-width:0;}
+ .cc-story,.cc-install-card,.cc-panel,.cc-tile {max-width:100%;overflow-wrap:anywhere;}
+ body.high-contrast #screen-busca > div:last-child {border:1px solid #94a3b8;}
+ body.high-contrast #search-sidebar-panel > div:first-child,
+ body.high-contrast #results-list {background:#111827!important;}
+}
+@media (min-width:360px) and (max-width:1023px) {
+ #search-sidebar-panel > div:first-child .grid.grid-cols-1 {grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:599px) {
+ main > section:not(#screen-busca) {padding:16px max(16px,env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));}
+ #mobile-header > div span:last-child {white-space:normal;line-height:1.2;}
+ #accessibility-bar {align-items:stretch;}
+ #accessibility-bar > div:first-child {display:none;}
+ #accessibility-bar > div:last-child {width:100%;justify-content:space-between;margin:0;flex-wrap:nowrap;}
+ #accessibility-bar > div:last-child > div {flex:0 0 auto;}
+ #accessibility-bar #btn-contrast {flex:1 1 auto;}
+ #screen-home .relative.bg-gradient-to-br {padding:20px;border-radius:20px;}
+ #screen-home .relative.bg-gradient-to-br .grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+ #screen-home .grid.grid-cols-2 > div[onclick] {padding:12px;min-height:124px;}
+ #screen-home .grid.grid-cols-2 > div[onclick] > div:first-child {width:44px;height:44px;}
+ #screen-home .grid.grid-cols-1.md\:grid-cols-2 > div {flex-direction:column;padding:18px;gap:12px;}
+ #screen-home .grid.grid-cols-1.md\:grid-cols-2 > div > div:first-child {padding:12px;}
+ #screen-home .bg-gradient-to-r button {width:100%;justify-content:center;white-space:normal;}
+ #screen-detalhes > div:first-child {padding:18px;}
+ #screen-detalhes > div:first-child > div > div:last-child {grid-template-columns:minmax(0,1fr);}
+ #screen-detalhes .grid.grid-cols-1.md\:grid-cols-3 {gap:12px;}
+ /* A altura fixa pertence somente as imagens da galeria. Os paineis de
+    acessibilidade e avaliacoes precisam crescer conforme o conteudo/fonte. */
+ #screen-detalhes > .space-y-2 .grid.grid-cols-1.md\:grid-cols-3 > div {height:clamp(180px,58vw,240px);}
+ #screen-detalhes .md\:col-span-1,#screen-detalhes .md\:col-span-2 {padding:18px;}
+ #screen-detalhes .md\:col-span-1 .flex.items-center.justify-between {align-items:flex-start;}
+ #screen-detalhes #comments-container > div > div:first-child {align-items:flex-start;}
+ #screen-detalhes #comments-container > div > div:first-child > div:first-child {align-items:flex-start;}
+ #screen-detalhes #comments-container > div > div:first-child > div:last-child {flex-shrink:0;}
+ #screen-avaliar #review-lock-card {padding:16px;gap:12px;}
+ #screen-avaliar #review-lock-card > div:first-child {padding:10px;}
+ #screen-avaliar #review-form .flex.items-center.gap-2 {gap:4px;justify-content:space-between;}
+ #screen-avaliar .star-btn {width:44px;height:44px;padding:7px;}
+ #screen-avaliar .star-btn svg {width:30px;height:30px;}
+ #screen-avaliar #review-form .grid.grid-cols-2 {grid-template-columns:minmax(0,1fr);}
+ #screen-admin > div:first-child {padding:16px;}
+ #screen-admin > div:nth-child(2) {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+ #screen-admin > div:nth-child(2) > div {padding:12px;}
+ #screen-admin > div:nth-child(2) h4 {font-size:1.5rem;}
+ #screen-admin table {min-width:0;display:block;}
+ #screen-admin table thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+ #admin-table-body {display:block;}
+ #admin-table-body tr {display:block;padding:12px;border-bottom:1px solid #94a3b8;background:#fff;}
+ #admin-table-body td {display:block;width:100%;padding:8px 0;text-align:left;overflow-wrap:anywhere;font-size:.875rem;}
+ #admin-table-body td::before {display:block;font-weight:700;margin-bottom:4px;}
+ #admin-table-body td:nth-child(1)::before {content:'Cidadão / Usuário';}
+ #admin-table-body td:nth-child(2)::before {content:'Estabelecimento';}
+ #admin-table-body td:nth-child(3)::before {content:'Avaliação e itens';}
+ #admin-table-body td:nth-child(4)::before {content:'Comentário';}
+ #admin-table-body td:nth-child(5)::before {content:'Status';}
+ #admin-table-body td:nth-child(6)::before {content:'Ações administrativas';}
+ #admin-table-body button {min-height:44px;min-width:44px;}
+ #admin-table-body td:last-child > div {justify-content:flex-start;flex-wrap:wrap;}
+ body.high-contrast #admin-table-body tr {background:#111827!important;}
+ #screen-admin #content-tab-relatorios > .grid > div {padding:16px;}
+ #screen-admin #content-tab-relatorios .grid.grid-cols-2 {grid-template-columns:minmax(0,1fr);}
+ #screen-admin #content-tab-relatorios .bg-slate-900 {align-items:flex-start;gap:10px;}
+ #screen-admin #content-tab-relatorios .bg-slate-900 > span {font-size:1rem;text-align:right;}
+ .cc-grid,.cc-demo {grid-template-columns:minmax(0,1fr);}
+ .cc-actions > button {flex:1 1 130px;}
+ .cc-nav {align-items:flex-start;gap:16px;}
+ .cc-nav > .cc-actions {width:100%;}
+ .cc-brand {font-size:1.2rem;}
+ .cc-hero h1 {font-size:clamp(2rem,10vw,3rem);}
+ .cc-story {padding:20px;margin:28px 0;}
+ .cc-tile,.cc-form {padding:18px;}
+ .cc-install-card {padding:20px;}
+ .cc-install-card > div {min-width:0;flex-basis:100%;}
+ .cc-install-card > button {width:100%;}
+ #screen-avaliar form {padding:16px;}
+ #screen-avaliar button {min-height:44px;}
+ #modal-cadastrar-local .grid.grid-cols-2 {grid-template-columns:minmax(0,1fr);}
+ #modal-cadastrar-local .pt-2.flex {flex-direction:column-reverse;}
+}
+@media (min-width:1024px) and (max-width:1279px) {
+ #screen-detalhes > div:first-child > div {flex-direction:column;}
+ #screen-detalhes > div:first-child > div > div:last-child {width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
+ #screen-detalhes > div:first-child > div > div:last-child button {width:100%;min-width:0;justify-content:center;white-space:normal;}
+}
+@media (min-width:1024px) {
+ #app-sidebar {width:256px;min-width:256px;}
+ #leaflet-map ~ button {right:72px;bottom:18px;min-height:48px;}
+ #screen-busca .leaflet-bottom.leaflet-right {right:8px;bottom:68px;}
+ #screen-busca .leaflet-control-zoom a {width:44px;height:44px;line-height:44px;}
+ [vw-access-button] {right:8px!important;bottom:12px!important;}
+ #screen-detalhes > div:first-child > div {flex-wrap:wrap;}
+ #screen-detalhes > div:first-child > div > div:last-child {min-width:0;max-width:100%;}
+ #screen-detalhes > div:first-child > div > div:last-child button {min-height:44px;white-space:normal;}
+ #screen-admin {width:100%;min-width:0;max-width:100%;}
+ #screen-admin > * {min-width:0;max-width:100%;}
+ #screen-admin > div:first-child {flex-wrap:wrap;}
+ #screen-admin > div:first-child > div:first-child {flex:1 1 480px;min-width:0;}
+ #screen-admin > div:first-child > div:last-child {flex:1 1 420px;min-width:0;max-width:100%;}
+ #screen-admin > div:first-child > div:last-child > div:first-child {flex-wrap:wrap;}
+}
+@media(max-width:359px) {
+ #screen-admin > div:nth-child(2) {grid-template-columns:1fr;}
+ #accessibility-bar > div:last-child {flex-wrap:wrap;}
+ #accessibility-bar > div:last-child > div {width:100%;display:grid;grid-template-columns:repeat(3,1fr);}
+ #screen-home .grid.grid-cols-2 {grid-template-columns:minmax(0,1fr);}
+ #screen-avaliar .star-btn {width:44px;height:44px;min-width:44px;padding:7px;}
+ #screen-avaliar .star-btn svg {width:28px;height:28px;}
+}
+@media (max-width:1023px) and (orientation:landscape) and (max-height:600px) {
+ #screen-busca > div:last-child {height:calc(100dvh - 130px);min-height:300px;}
+ #screen-busca > #search-sidebar-panel.hidden + div {height:calc(100dvh - 110px);min-height:300px;}
+ #mobile-header {padding-top:6px;padding-bottom:6px;}
+ #mobile-header .cc-brand-icon {width:36px;height:36px;}
+ #accessibility-bar {padding-top:4px;padding-bottom:4px;}
+ #accessibility-bar button {min-height:40px;}
+}
+@media (display-mode:standalone) and (max-width:1023px) {
+ body > main {padding-bottom:env(safe-area-inset-bottom);}
+ #mobile-header {padding-top:max(10px,env(safe-area-inset-top));}
+}
+</style>
+
+<style id="cc-high-contrast-accessibility">
+.hc-only { display: none !important; }
+/*
+ * Alto contraste WCAG 2.1.
+ * Esta camada fica deliberadamente no fim dos estilos e somente atua quando
+ * body.high-contrast esta presente; o tema visual normal permanece intacto.
+ */
+body.high-contrast {
+    --hc-bg: #000000;
+    --hc-surface: #111111;
+    --hc-surface-raised: #1b1b1b;
+    --hc-text: #ffffff;
+    --hc-muted: #e5e7eb;
+    --hc-accent: #ffd800;
+    --hc-focus: #66d9ff;
+    --hc-border: #b8c0cc;
+    background: var(--hc-bg) !important;
+    color: var(--hc-text) !important;
+}
+body.high-contrast .hc-only { display: block !important; }
+
+/* Superficies: sem transparencia, imagem de fundo ou gradiente enganoso. */
+body.high-contrast :is(aside, header, main, section, dialog),
+body.high-contrast :is(.bg-white, .bg-gray-50, .bg-gray-100, .bg-gray-200, .bg-slate-50, .bg-slate-100,
+    .bg-blue-50, .bg-blue-100, .bg-amber-50, .bg-amber-100, .bg-emerald-50, .bg-emerald-100,
+    .bg-green-50, .bg-red-50, .bg-purple-50, .bg-purple-100),
+body.high-contrast [class*="bg-white/"],
+body.high-contrast [class*="bg-slate-"],
+body.high-contrast [class*="bg-gradient-"] {
+    background-color: var(--hc-surface) !important;
+    background-image: none !important;
+    border-color: var(--hc-border) !important;
+    box-shadow: none !important;
+}
+body.high-contrast :is(.cc-tile, .cc-form, .cc-preview, .cc-panel, .cc-story, .cc-install-card),
+body.high-contrast #review-form,
+body.high-contrast #review-lock-card,
+body.high-contrast #modal-cadastrar-local > div,
+body.high-contrast #toast {
+    background: var(--hc-surface) !important;
+    color: var(--hc-text) !important;
+    border: 2px solid var(--hc-border) !important;
+    box-shadow: none !important;
+}
+
+/* Texto comum: branco (21:1) ou cinza claro (>= 15:1) sobre preto. */
+body.high-contrast :is(h1, h2, h3, h4, h5, h6, p, li, dt, dd, small, label, td),
+body.high-contrast [class*="text-gray-"],
+body.high-contrast [class*="text-slate-"],
+body.high-contrast [class*="text-blue-"],
+body.high-contrast [class*="text-indigo-"],
+body.high-contrast [class*="text-purple-"],
+body.high-contrast [class*="text-emerald-"],
+body.high-contrast [class*="text-green-"],
+body.high-contrast [class*="text-red-"],
+body.high-contrast [class*="text-amber-"],
+body.high-contrast [class*="text-yellow-"] {
+    color: var(--hc-text) !important;
+}
+body.high-contrast :is(.cc-copy, .cc-story p, .leaflet-control-attribution),
+body.high-contrast :is(p, span, small).text-gray-400,
+body.high-contrast :is(p, span, small).text-gray-500 {
+    color: var(--hc-muted) !important;
+}
+body.high-contrast :is(strong, b, .font-black, .font-extrabold, .cc-accent, .cc-kicker, .cc-link) {
+    color: var(--hc-accent) !important;
+}
+body.high-contrast .text-transparent {
+    color: var(--hc-text) !important;
+    background: none !important;
+    -webkit-text-fill-color: var(--hc-text) !important;
+}
+
+/* Controles: limites visiveis (>= 3:1) e rotulos com contraste elevado. */
+body.high-contrast :is(input, select, textarea) {
+    background: var(--hc-bg) !important;
+    color: var(--hc-text) !important;
+    border: 2px solid var(--hc-border) !important;
+    box-shadow: none !important;
+    caret-color: var(--hc-accent);
+}
+body.high-contrast :is(input, textarea)::placeholder {
+    color: #d1d5db !important;
+    opacity: 1;
+}
+body.high-contrast :is(input[type="checkbox"], input[type="radio"]) {
+    accent-color: var(--hc-accent);
+    outline: 1px solid var(--hc-text);
+}
+body.high-contrast :is(button, a[href], a[onclick], summary, [role="button"]) {
+    text-decoration-thickness: 2px;
+    text-underline-offset: .2em;
+}
+body.high-contrast button,
+body.high-contrast :is(.cc-btn, [class*="bg-blue-6"], [class*="bg-blue-7"], [class*="bg-indigo-6"],
+    [class*="bg-emerald-"], [class*="bg-green-"], [class*="bg-red-"], [class*="bg-amber-6"]) {
+    background: var(--hc-accent) !important;
+    color: #000000 !important;
+    border: 2px solid var(--hc-accent) !important;
+    box-shadow: none !important;
+}
+body.high-contrast button[class]:not(:disabled),
+body.high-contrast button[class] :is(span, svg),
+body.high-contrast .cc-btn[class] {
+    color: #000000 !important;
+}
+body.high-contrast button[class]:not(:disabled),
+body.high-contrast .cc-btn[class] {
+    background-color: var(--hc-accent) !important;
+    background-image: none !important;
+    border-color: var(--hc-accent) !important;
+}
+body.high-contrast button :is(span, svg),
+body.high-contrast .cc-btn :is(span, svg) { color: inherit !important; }
+body.high-contrast button[class]:hover,
+body.high-contrast .cc-btn[class]:hover {
+    background: #000000 !important;
+    color: var(--hc-accent) !important;
+    border-color: var(--hc-accent) !important;
+    text-decoration: underline;
+}
+body.high-contrast button:disabled {
+    background: #2b2b2b !important;
+    color: #e5e7eb !important;
+    border-color: #e5e7eb !important;
+    border-style: dashed !important;
+    opacity: 1 !important;
+}
+
+/* Neutraliza fundos utilitarios coloridos que aparecem em cards/avatares dinamicos. */
+body.high-contrast div[class*="bg-blue-"],
+body.high-contrast div[class*="bg-indigo-"],
+body.high-contrast div[class*="bg-purple-"],
+body.high-contrast div[class*="bg-pink-"],
+body.high-contrast div[class*="bg-cyan-"],
+body.high-contrast div[class*="bg-sky-"],
+body.high-contrast div[class*="bg-emerald-"],
+body.high-contrast div[class*="bg-green-"],
+body.high-contrast div[class*="bg-red-"],
+body.high-contrast div[class*="bg-amber-"],
+body.high-contrast div[class*="bg-yellow-"],
+body.high-contrast div[class*="bg-gray-"],
+body.high-contrast div[class*="bg-white"] {
+    background-color: var(--hc-surface) !important;
+    background-image: none !important;
+    color: var(--hc-text) !important;
+    border-color: var(--hc-border) !important;
+}
+body.high-contrast div.absolute[class*="bg-"] {
+    background: #000000 !important;
+    color: #ffffff !important;
+    border: 2px solid var(--hc-accent) !important;
+    backdrop-filter: none !important;
+}
+body.high-contrast #admin-locais-grid button[class] {
+    background: var(--hc-accent) !important;
+    color: #000000 !important;
+    border: 2px solid var(--hc-accent) !important;
+}
+
+/* Foco consistente e independente da cor, inclusive no mapa. */
+body.high-contrast :is(button, a[href], a[onclick], input, select, textarea, summary, [tabindex], .leaflet-interactive):focus-visible {
+    outline: 4px solid var(--hc-focus) !important;
+    outline-offset: 3px !important;
+    box-shadow: 0 0 0 2px #000000 !important;
+}
+body.high-contrast :is(input, select, textarea):focus {
+    border-color: var(--hc-focus) !important;
+}
+
+/* Selecao possui forma/texto, nao apenas outra cor. */
+body.high-contrast .sidebar-active,
+body.high-contrast button[aria-pressed="true"],
+body.high-contrast button[aria-selected="true"] {
+    background: var(--hc-accent) !important;
+    color: #000000 !important;
+    border: 3px double #000000 !important;
+    text-decoration: underline !important;
+}
+body.high-contrast #app-sidebar nav button.sidebar-active::after,
+body.high-contrast button[id^="cat-"][aria-pressed="true"]::before,
+body.high-contrast button[id^="btn-tab-"][aria-selected="true"]::before {
+    content: "\2713";
+    font-weight: 900;
+    margin-left: auto;
+}
+body.high-contrast button[id^="cat-"][aria-pressed="true"]::before,
+body.high-contrast button[id^="btn-tab-"][aria-selected="true"]::before { margin: 0 .35rem 0 0; }
+
+/* Badges mantem o estado escrito e recebem contorno/padrao, sem depender de verde/vermelho. */
+body.high-contrast :is([id^="badge-"], #detail-selo-ouro-badge, span.rounded-full,
+    span.bg-amber-50, span.bg-amber-100, span.bg-yellow-50, span.bg-emerald-50,
+    span.bg-emerald-100, span.bg-red-50, span.bg-gray-200) {
+    background: var(--hc-bg) !important;
+    color: var(--hc-text) !important;
+    border: 2px solid var(--hc-accent) !important;
+    box-shadow: none !important;
+}
+body.high-contrast [id^="badge-"][data-available="false"] {
+    border-style: dashed !important;
+}
+body.high-contrast [id^="badge-"][data-available="true"]::before { content: "\2713  "; }
+body.high-contrast [id^="badge-"][data-available="false"]::before { content: "\2715  "; }
+
+/* Avaliacao por estrelas: selecionada tambem tem preenchimento, contorno e aria-pressed. */
+body.high-contrast #review-form .star-btn {
+    background: #000000 !important;
+    color: var(--hc-text) !important;
+    border: 2px solid var(--hc-border) !important;
+}
+body.high-contrast #review-form .star-btn[aria-pressed="true"] {
+    color: #000000 !important;
+    background: var(--hc-accent) !important;
+    border-color: var(--hc-accent) !important;
+}
+
+/* Tabelas e relatorios administrativos. */
+body.high-contrast :is(table, thead, tbody, tr, th, td) {
+    background: var(--hc-bg) !important;
+    color: var(--hc-text) !important;
+    border-color: var(--hc-border) !important;
+}
+body.high-contrast th { color: var(--hc-accent) !important; }
+body.high-contrast tbody tr:hover { outline: 2px solid var(--hc-focus); outline-offset: -2px; }
+body.high-contrast #content-tab-relatorios .h-3.bg-gray-100 {
+    background: #333333 !important;
+    border: 1px solid var(--hc-border) !important;
+}
+body.high-contrast #content-tab-relatorios .h-full.bg-blue-600 {
+    background: var(--hc-accent) !important;
+}
+
+/* Leaflet: mapa, marcadores, pop-ups e controles gerados dinamicamente. */
+body.high-contrast .leaflet-tile-pane { filter: grayscale(1) contrast(1.35) brightness(.72); }
+body.high-contrast .leaflet-container {
+    background: #000000 !important;
+    border: 2px solid var(--hc-border) !important;
+}
+body.high-contrast .cc-map-pin {
+    background: #000000 !important;
+    color: #ffffff !important;
+    border: 4px solid var(--hc-accent) !important;
+    box-shadow: 0 0 0 2px #000000 !important;
+}
+body.high-contrast :is(.leaflet-popup-content-wrapper, .leaflet-popup-tip, .leaflet-bar a, .leaflet-control-attribution, #map-attribution) {
+    background: #000000 !important;
+    color: #ffffff !important;
+    border-color: var(--hc-border) !important;
+}
+body.high-contrast .leaflet-popup-content :is(h4, p, span) { color: #ffffff !important; }
+body.high-contrast .leaflet-popup-content button {
+    background: var(--hc-accent) !important;
+    color: #000000 !important;
+    border: 2px solid #000000 !important;
+}
+body.high-contrast .leaflet-control-attribution a { color: var(--hc-focus) !important; text-decoration: underline; }
+body.high-contrast .leaflet-control-zoom a { font-weight: 900; }
+
+/* Toast: borda e prefixo textual tornam o tipo perceptivel sem a cor do icone. */
+body.high-contrast #toast[data-type="success"] { border-left: 8px solid var(--hc-accent) !important; }
+body.high-contrast #toast[data-type="error"] { border-left: 8px double #ffffff !important; }
+body.high-contrast #toast[data-type="info"] { border-left: 8px solid var(--hc-focus) !important; }
+body.high-contrast #toast-icon-box { background: #000000 !important; color: #ffffff !important; border: 1px solid #ffffff; }
+
+@media (forced-colors: active) {
+    body.high-contrast * { forced-color-adjust: auto; }
+}
+</style>
 </head>
 <body class="welcome-mode bg-gray-50 text-gray-800 flex h-screen overflow-hidden">
 
@@ -416,7 +906,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
                 <span class="hidden sm:inline text-slate-200">Acessibilidade Digital:</span>
             </div>
             <div class="flex items-center gap-3">
-                <button onclick="toggleHighContrast()" id="btn-contrast" class="bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 px-2.5 py-1 rounded-lg flex items-center gap-1.5 transition-all text-[11px] font-bold">
+                <button onclick="toggleHighContrast()" id="btn-contrast" aria-pressed="false" class="bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 px-2.5 py-1 rounded-lg flex items-center gap-1.5 transition-all text-[11px] font-bold">
                     <i data-lucide="eye" class="w-3.5 h-3.5"></i> Alto Contraste
                 </button>
                 <div class="flex items-center border border-slate-700 rounded-lg overflow-hidden bg-slate-800 text-amber-300">
@@ -429,19 +919,10 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
 
         
         <!-- HEADER MOBILE (Aparece apenas na tela do celular) -->
-        <header class="md:hidden bg-white border-b border-gray-200 p-4 flex items-center justify-between sticky top-0 z-30 shadow-sm">
-            <div class="flex items-center gap-2">
-                <div class="bg-blue-600 text-white p-1.5 rounded-lg">
-                    <i data-lucide="map-pin" class="w-5 h-5"></i>
-                </div>
-                <div>
-                    <span class="font-bold text-sm text-gray-900 block leading-none">Cidade Conecta</span>
-                    <span class="text-[9px] text-green-600 font-semibold leading-none">ODS 11 - Sustentabilidade</span>
-                </div>
-            </div>
-            <button onclick="toggleSidebar()" class="p-2 hover:bg-gray-100 rounded-xl text-gray-600 transition-colors">
-                <i data-lucide="menu" class="w-6 h-6"></i>
-            </button>
+        <header id="mobile-header" class="md:hidden bg-white border-b border-gray-200 p-4 flex items-center gap-3 sticky top-0 z-30 shadow-sm">
+            <button id="mobile-menu-button" type="button" onclick="toggleSidebar()" aria-label="Abrir menu de navegação" aria-controls="app-sidebar" aria-expanded="false" class="p-2 rounded-xl text-gray-600 transition-colors"><i data-lucide="menu" class="w-6 h-6"></i></button>
+            <img src="icon-192.png" alt="" class="cc-brand-icon">
+            <div class="min-w-0"><span class="font-bold text-gray-900 block">Cidade Conecta</span><span class="text-xs text-green-600 font-semibold">ODS 11 - Sustentabilidade</span></div>
         </header>
         
         <!-- ================= SCREEN 1: HOME ================= -->
@@ -790,20 +1271,20 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
                     <!-- Filtros de Acessibilidade -->
                     <div class="space-y-2">
                         <span class="text-xs font-bold text-gray-500 uppercase tracking-wider block">Filtros de Acessibilidade</span>
-                        <div class="grid grid-cols-1 gap-2">
-                            <label class="flex items-center gap-2.5 text-xs text-gray-600 cursor-pointer hover:text-gray-900 font-medium">
+                        <div id="accessibility-filters" class="grid grid-cols-1 gap-2">
+                            <label for="filter-rampa" data-filter-target="filter-rampa" class="flex items-center gap-2.5 text-xs text-gray-600 cursor-pointer hover:text-gray-900 font-medium">
                                 <input type="checkbox" id="filter-rampa" onchange="filterLocais()" class="rounded border-gray-300 text-blue-600 focus:ring-blue-500 w-4 h-4"> Rampa de Acesso
                             </label>
-                            <label class="flex items-center gap-2.5 text-xs text-gray-600 cursor-pointer hover:text-gray-900 font-medium">
+                            <label for="filter-banheiro" data-filter-target="filter-banheiro" class="flex items-center gap-2.5 text-xs text-gray-600 cursor-pointer hover:text-gray-900 font-medium">
                                 <input type="checkbox" id="filter-banheiro" onchange="filterLocais()" class="rounded border-gray-300 text-blue-600 focus:ring-blue-500 w-4 h-4"> Banheiro Adaptado
                             </label>
-                            <label class="flex items-center gap-2.5 text-xs text-gray-600 cursor-pointer hover:text-gray-900 font-medium">
+                            <label for="filter-elevador" data-filter-target="filter-elevador" class="flex items-center gap-2.5 text-xs text-gray-600 cursor-pointer hover:text-gray-900 font-medium">
                                 <input type="checkbox" id="filter-elevador" onchange="filterLocais()" class="rounded border-gray-300 text-blue-600 focus:ring-blue-500 w-4 h-4"> Elevador de Acesso
                             </label>
-                            <label class="flex items-center gap-2.5 text-xs text-gray-600 cursor-pointer hover:text-gray-900 font-medium">
+                            <label for="filter-pisotatil" data-filter-target="filter-pisotatil" class="flex items-center gap-2.5 text-xs text-gray-600 cursor-pointer hover:text-gray-900 font-medium">
                                 <input type="checkbox" id="filter-pisotatil" onchange="filterLocais()" class="rounded border-gray-300 text-blue-600 focus:ring-blue-500 w-4 h-4"> Piso Tátil Direcional
                             </label>
-                            <label class="flex items-center gap-2.5 text-xs text-gray-600 cursor-pointer hover:text-gray-900 font-medium">
+                            <label for="filter-vagas" data-filter-target="filter-vagas" class="flex items-center gap-2.5 text-xs text-gray-600 cursor-pointer hover:text-gray-900 font-medium">
                                 <input type="checkbox" id="filter-vagas" onchange="filterLocais()" class="rounded border-gray-300 text-blue-600 focus:ring-blue-500 w-4 h-4"> Vagas Reservadas (PCD)
                             </label>
                         </div>
@@ -817,21 +1298,25 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
             </div>
 
             <!-- Painel Direito - Mapa Real Interativo Estilo Life360 (OpenStreetMap + Leaflet.js) -->
-            <div class="flex-1 bg-gray-100 relative h-full overflow-hidden">
+            <div class="flex-1 bg-gray-100 relative h-full overflow-hidden flex flex-col">
                 <!-- Botão Flutuante de Restaurar Painel (Caso o mapa esteja expandido estilo Life360) -->
-                <button id="floating-restore-btn" onclick="toggleExpandMap()" class="hidden absolute top-4 left-4 z-30 bg-white/90 backdrop-blur-md text-gray-800 font-bold px-4 py-2.5 rounded-2xl shadow-xl border border-gray-200 flex items-center gap-2 hover:bg-white transition-all">
+                <button id="floating-restore-btn" onclick="toggleExpandMap()" class="hidden absolute top-14 left-4 z-30 bg-white/90 backdrop-blur-md text-gray-800 font-bold px-4 py-2.5 rounded-2xl shadow-xl border border-gray-200 flex items-center gap-2 hover:bg-white transition-all">
                     <i data-lucide="menu" class="w-4 h-4 text-blue-600"></i>
                     <span class="text-xs">Mostrar Filtros & Busca</span>
                 </button>
 
-                <!-- Badge Flutuante do Modo Life360 / Cidade Conecta -->
-                <div class="absolute top-4 right-4 z-30 bg-gray-900/80 backdrop-blur-md text-white text-xs font-semibold px-4 py-2 rounded-2xl shadow-xl flex items-center gap-2">
+                <!-- Status do mapa fora da área navegável -->
+                <div id="map-live-status" class="flex-none bg-gray-900 text-white text-xs font-semibold px-4 py-2 flex items-center gap-2 border-b border-gray-700">
                     <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
                     <span>Mapa de Acessibilidade do Gama-DF (Ao Vivo)</span>
                 </div>
 
                 <!-- Container do Mapa Real Leaflet.js -->
-                <div id="leaflet-map" class="w-full h-full min-h-[450px] relative"></div>
+                <div id="leaflet-map" class="w-full flex-1 min-h-0 relative"></div>
+
+                <div id="map-attribution" class="flex-none bg-white text-gray-500 text-[9px] leading-tight px-2 py-1 border-t border-gray-200">
+                    <a href="https://www.esri.com/" target="_blank" rel="noopener noreferrer" class="hover:underline">Tiles &copy; Esri — Esri, DeLorme, NAVTEQ, TomTom</a> | Cidade Conecta Gama-DF
+                </div>
 
                 <!-- Botão Flutuante de GPS (Minha Localização) -->
                 <button onclick="getUserLocation()" title="Minha Localização Atual (GPS)" class="absolute bottom-6 right-6 z-[1000] bg-white hover:bg-blue-50 text-blue-600 font-bold p-3 rounded-full shadow-2xl border border-gray-200 flex items-center justify-center gap-2 hover:scale-105 transition-all">
@@ -1061,11 +1546,11 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
                 <div class="space-y-2">
                     <label class="text-xs font-bold text-gray-700 block">Classificação Geral (Estrelas)</label>
                     <div class="flex items-center gap-2">
-                        <button type="button" onclick="setRating(1)" class="star-btn p-1 text-gray-300 hover:text-amber-400 transition-colors"><i data-lucide="star" class="w-8 h-8 fill-current"></i></button>
-                        <button type="button" onclick="setRating(2)" class="star-btn p-1 text-gray-300 hover:text-amber-400 transition-colors"><i data-lucide="star" class="w-8 h-8 fill-current"></i></button>
-                        <button type="button" onclick="setRating(3)" class="star-btn p-1 text-gray-300 hover:text-amber-400 transition-colors"><i data-lucide="star" class="w-8 h-8 fill-current"></i></button>
-                        <button type="button" onclick="setRating(4)" class="star-btn p-1 text-gray-300 hover:text-amber-400 transition-colors"><i data-lucide="star" class="w-8 h-8 fill-current"></i></button>
-                        <button type="button" onclick="setRating(5)" class="star-btn p-1 text-gray-300 hover:text-amber-400 transition-colors"><i data-lucide="star" class="w-8 h-8 fill-current"></i></button>
+                        <button type="button" onclick="setRating(1)" aria-label="1 estrela" aria-pressed="false" class="star-btn p-1 text-gray-300 hover:text-amber-400 transition-colors"><i data-lucide="star" class="w-8 h-8 fill-current"></i></button>
+                        <button type="button" onclick="setRating(2)" aria-label="2 estrelas" aria-pressed="false" class="star-btn p-1 text-gray-300 hover:text-amber-400 transition-colors"><i data-lucide="star" class="w-8 h-8 fill-current"></i></button>
+                        <button type="button" onclick="setRating(3)" aria-label="3 estrelas" aria-pressed="false" class="star-btn p-1 text-gray-300 hover:text-amber-400 transition-colors"><i data-lucide="star" class="w-8 h-8 fill-current"></i></button>
+                        <button type="button" onclick="setRating(4)" aria-label="4 estrelas" aria-pressed="false" class="star-btn p-1 text-gray-300 hover:text-amber-400 transition-colors"><i data-lucide="star" class="w-8 h-8 fill-current"></i></button>
+                        <button type="button" onclick="setRating(5)" aria-label="5 estrelas" aria-pressed="false" class="star-btn p-1 text-gray-300 hover:text-amber-400 transition-colors"><i data-lucide="star" class="w-8 h-8 fill-current"></i></button>
                     </div>
                     <span id="star-error" class="hidden text-[10px] font-bold text-red-500">Por favor, escolha uma nota (Regra RN02)!</span>
                 </div>
@@ -1584,7 +2069,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
     </main>
 
     <!-- NOTIFICAÇÃO MODERNA (TOAST) -->
-    <div id="toast" class="fixed bottom-5 right-5 bg-gray-900 text-white px-5 py-3.5 rounded-2xl shadow-xl flex items-center gap-3 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none z-50 text-xs font-semibold">
+    <div id="toast" role="status" aria-live="polite" aria-atomic="true" data-type="info" class="fixed bottom-5 right-5 bg-gray-900 text-white px-5 py-3.5 rounded-2xl shadow-xl flex items-center gap-3 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none z-50 text-xs font-semibold">
         <div id="toast-icon-box" class="bg-blue-600 text-white p-1 rounded-lg">
             <i data-lucide="info" class="w-4 h-4"></i>
         </div>
@@ -1985,9 +2470,74 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
         }
 
         // Inicialização
+        // O VLibras cobre os textos com uma camada de captura e pode sintetizar
+        // o clique no primeiro checkbox. Registre antes de inicializar o widget.
+        let vlibrasFilterClickInProgress = false;
+        document.addEventListener('click', event => {
+            const clickedElement = event.target instanceof Element ? event.target : null;
+
+            // Mantém a leitura do texto pelo VLibras, mas bloqueia o segundo
+            // clique artificial que ele envia ao primeiro filtro (Rampa).
+            if ((vlibrasFilterClickInProgress || !event.isTrusted) &&
+                clickedElement?.closest('#accessibility-filters')) {
+                event.preventDefault();
+                event.stopImmediatePropagation();
+                return;
+            }
+
+            if (clickedElement?.closest('input[type="checkbox"]')) return;
+
+            const directLabel = clickedElement?.closest('label[data-filter-target]');
+            const labelUnderPointer = document.elementsFromPoint(event.clientX, event.clientY)
+                .map(element => element.closest('label[data-filter-target]'))
+                .find(Boolean);
+            const label = directLabel || labelUnderPointer;
+            if (!label || !label.closest('#accessibility-filters')) return;
+
+            const checkbox = document.getElementById(label.dataset.filterTarget);
+            if (!(checkbox instanceof HTMLInputElement)) return;
+
+            const filterCheckboxes = Array.from(
+                document.querySelectorAll('#accessibility-filters input[type="checkbox"]')
+            );
+            const expectedStates = new Map(
+                filterCheckboxes.map(input => [input, input.checked])
+            );
+            expectedStates.set(checkbox, !checkbox.checked);
+
+            event.preventDefault();
+            checkbox.checked = !checkbox.checked;
+            checkbox.dispatchEvent(new Event('change', { bubbles: true }));
+            vlibrasFilterClickInProgress = true;
+
+            // O widget ainda pode alterar a primeira caixa durante a ação
+            // padrão do clique. Ao fim do evento, restaura exatamente o estado
+            // esperado dos cinco filtros sem impedir a tradução em Libras.
+            const reconcileFilterState = () => {
+                let corrected = false;
+                expectedStates.forEach((expected, input) => {
+                    if (input.checked !== expected) {
+                        input.checked = expected;
+                        corrected = true;
+                    }
+                });
+                if (corrected) filterLocais();
+                vlibrasFilterClickInProgress = false;
+            };
+            setTimeout(reconcileFilterState, 0);
+            requestAnimationFrame(reconcileFilterState);
+        }, true);
+
         document.addEventListener("DOMContentLoaded", () => {
             lucide.createIcons();
             renderLocaisResultList();
+            document.querySelectorAll('button[id^="cat-"]').forEach(button => {
+                button.setAttribute('aria-pressed', String(button.id === 'cat-all'));
+            });
+            document.querySelectorAll('button[id^="btn-tab-"]').forEach(button => {
+                button.setAttribute('role', 'tab');
+                button.setAttribute('aria-selected', String(button.id === 'btn-tab-moderacao'));
+            });
             restoreSession();
         });
 
@@ -2012,6 +2562,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
 
             const targetScreen = document.getElementById(screenId);
             if (targetScreen) targetScreen.classList.remove('hidden');
+            document.querySelector("body > main").scrollTop = 0;
             if (screenId === 'screen-busca') {
                 setTimeout(() => {
                     initLeafletMap();
@@ -2020,7 +2571,11 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
             }
 
             const targetNav = document.getElementById('nav-' + screenId);
-            if (targetNav) targetNav.classList.add('sidebar-active');
+            document.querySelectorAll('#app-sidebar nav button').forEach(button => button.removeAttribute('aria-current'));
+            if (targetNav) {
+                targetNav.classList.add('sidebar-active');
+                targetNav.setAttribute('aria-current', 'page');
+            }
 
             // Ajusta o bloqueio/liberação do formulário de acordo com a Regra RN01 ao abrir a tela de avaliar
             if (screenId === 'screen-avaliar') {
@@ -2058,7 +2613,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
                 const emoji = getEmojiForLocal(local);
                 el.innerHTML = `
                     <div class="relative w-16 h-16 bg-gray-200 rounded-xl overflow-hidden shrink-0">
-                        <img src="${local.foto}" class="w-full h-full object-cover">
+                        <img src="${local.foto}" alt="Fachada de ${local.nome}" class="w-full h-full object-cover">
                         <span class="absolute top-1 left-1 bg-white/90 backdrop-blur-xs text-xs p-0.5 px-1 rounded-md shadow-xs">${emoji}</span>
                     </div>
                     <div class="space-y-0.5">
@@ -2078,6 +2633,11 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
 
         // NOVO: Funções de filtro por Categoria Rápida e Integração com Waze
         function filterByCategory(category) {
+
+            document.querySelectorAll('button[id^="cat-"]').forEach(button => {
+                button.setAttribute('aria-pressed', String(button.id === `cat-${category}` ||
+                    button.id === ({'Saúde':'cat-Saude','Assistência':'cat-Assistencia','Comércio':'cat-Comercio','Educação':'cat-Educacao','Serviços':'cat-Servicos'}[category])));
+            });
 
             if (category === 'SeloOuro') {
                 const filtered = locais_gama.filter(local => isSeloOuro(local));
@@ -2147,6 +2707,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
             const isContrast = document.body.classList.contains('high-contrast');
             const btn = document.getElementById('btn-contrast');
             if (btn) {
+                btn.setAttribute('aria-pressed', String(isContrast));
                 if (isContrast) {
                     btn.innerHTML = '<i data-lucide="eye" class="w-3.5 h-3.5"></i> Modo Normal 👁️';
                 } else {
@@ -2154,7 +2715,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
                 }
                 if (window.lucide) lucide.createIcons();
             }
-            showToast(isContrast ? "Modo Escuro / Alto Contraste Ativado! 👁️✨" : "Modo Normal Restaurado.", "info");
+            showToast(isContrast ? "Alto contraste ativado." : "Modo visual normal restaurado.", "info");
         }
 
         function changeFontSize(delta) {
@@ -2242,6 +2803,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
             // Instancia o mapa focado e BLOQUEADO exclusivamente na região do Gama-DF
             leafletMap = L.map('leaflet-map', { 
                 zoomControl: false,
+                attributionControl: false,
                 maxBounds: gamaBounds,
                 maxBoundsViscosity: 1.0, // Trava total para não arrastar para fora do Gama
                 minZoom: 13, // Impede zoom out excessivo que mostre outras cidades ou estados
@@ -2310,19 +2872,24 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
 
                 const customIcon = L.divIcon({
                     className: 'custom-pin',
-                    html: `<div style="background-color: ${color}; width: 44px; height: 44px; border-radius: 50%; border: 3px solid white; box-shadow: 0 10px 20px -3px rgba(0,0,0,0.35); display: flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1; cursor: pointer; transition: transform 0.2s;" class="hover:scale-125">
+                    html: `<div style="background-color: ${color}; width: 44px; height: 44px; border-radius: 50%; border: 3px solid white; box-shadow: 0 10px 20px -3px rgba(0,0,0,0.35); display: flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1; cursor: pointer; transition: transform 0.2s;" class="cc-map-pin hover:scale-125">
                         <span>${emoji}</span>
                     </div>`,
                     iconSize: [44, 44],
                     iconAnchor: [22, 22]
                 });
 
-                const marker = L.marker([local.lat, local.lng], { icon: customIcon }).addTo(leafletMap);
+                const marker = L.marker([local.lat, local.lng], {
+                    icon: customIcon,
+                    title: `${local.nome} — ${local.categoria}`,
+                    alt: `${local.nome}, categoria ${local.categoria}`
+                }).addTo(leafletMap);
 
                 const popupContent = `
                     <div style="width: 210px; text-align: left;">
-                        <img src="${local.foto}" style="width: 100%; height: 100px; object-fit: cover; border-radius: 12px; margin-bottom: 8px;">
+                        <img src="${local.foto}" alt="Fachada de ${local.nome}" style="width: 100%; height: 100px; object-fit: cover; border-radius: 12px; margin-bottom: 8px;">
                         <h4 style="font-weight: 700; color: #0f172a; font-size: 14px; margin: 0 0 2px 0;">${local.nome}</h4>
+                        <p class="hc-only" style="font-size: 11px; color: #334155; margin: 0 0 2px 0; font-weight: 700;">Categoria: ${local.categoria}</p>
                         <p style="font-size: 11px; color: #64748b; margin: 0 0 4px 0;">${local.endereco}</p>
                         ${isSeloOuro(local) ? '<div style="margin-bottom: 6px;"><span style="background-color: #fef3c7; color: #92400e; border: 1px solid #fcd34d; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 9999px; display: inline-flex; align-items: center; gap: 3px;">🏆 Selo Ouro (100%)</span></div>' : ''}
                         <div style="display: flex; items-center; justify-content: space-between;">
@@ -2545,6 +3112,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
 
         function updateBadge(id, available) {
             const badge = document.getElementById(id);
+            badge.dataset.available = String(available);
             if (available) {
                 badge.innerText = "Disponível";
                 badge.className = "bg-emerald-50 text-emerald-700 text-[10px] font-bold px-2 py-0.5 rounded-full";
@@ -2563,6 +3131,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
             if (!sidebar || !overlay) return;
 
             sidebarOpen = !sidebarOpen;
+            document.getElementById("mobile-menu-button")?.setAttribute("aria-expanded", String(sidebarOpen));
             if (sidebarOpen) {
                 sidebar.classList.remove('-translate-x-full');
                 sidebar.classList.add('translate-x-0');
@@ -2602,6 +3171,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
             activeRating = rating;
             const btns = document.querySelectorAll(".star-btn");
             btns.forEach((btn, index) => {
+                btn.setAttribute('aria-pressed', String(index < rating));
                 if (index < rating) {
                     btn.classList.add("text-amber-500");
                     btn.classList.remove("text-gray-300");
@@ -2692,6 +3262,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
                 const btn = document.getElementById(`btn-${t}`);
                 const contentEl = document.getElementById(`content-${t}`);
                 if (btn && contentEl) {
+                    btn.setAttribute('aria-selected', String(t === tabId));
                     if (t === tabId) {
                         btn.className = "flex-1 min-w-[160px] py-3 px-4 rounded-xl text-xs font-bold flex items-center justify-center gap-2 bg-blue-600 text-white shadow-md transition-all";
                         contentEl.classList.remove('hidden');
@@ -2824,6 +3395,7 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
             const iconBox = document.getElementById("toast-icon-box");
 
             msgSpan.innerText = message;
+            toast.dataset.type = type;
 
             if (type === "success") {
                 iconBox.className = "bg-emerald-600 text-white p-1 rounded-lg";
@@ -2914,6 +3486,30 @@ body.high-contrast #review-form #star-error { color: #fca5a5 !important; }
     </script>
     <script>
         new window.VLibras.Widget('https://vlibras.gov.br/app');
+
+        // Ajuste estritamente visual: o botão oficial vive em Shadow DOM e
+        // precisa ser afastado dos controles do mapa em telas pequenas/PWA.
+        function positionVlibrasButton(attempt = 0) {
+            const host = document.getElementById('vlibras-access-wrapper');
+            const shadow = host && host.shadowRoot;
+            const access = shadow && shadow.getElementById('vlibras-access');
+            if (!access) {
+                if (attempt < 20) setTimeout(() => positionVlibrasButton(attempt + 1), 100);
+                return;
+            }
+            if (!shadow.getElementById('cc-vlibras-mobile-fix')) {
+                const style = document.createElement('style');
+                style.id = 'cc-vlibras-mobile-fix';
+                style.textContent = `
+                    #vlibras-access { top:auto !important; bottom:max(12px, env(safe-area-inset-bottom)) !important; width:48px !important; height:48px !important; }
+                    #vlibras-access:hover, #vlibras-access:has(#vlibras-button:focus-visible) { width:min(200px, calc(100vw - 20px)) !important; }
+                    #vlibras-button, #vlibras-popup { height:48px !important; }
+                    #vlibras-button { width:48px !important; min-width:48px !important; }
+                `;
+                shadow.appendChild(style);
+            }
+        }
+        positionVlibrasButton();
     
                 
 
